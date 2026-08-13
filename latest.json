@@ -1,0 +1,6 @@
+{
+  "_note": "Update manifest for Portfolio Manager. Publish this file on a public static host and set UPDATE_MANIFEST_URL to its raw URL; the app fetches it and compares `version` against its own. The app sends nothing to whoever serves it — no identifiers, no version, no query string — so the less this file holds, the less there is to think about. Where it may and may not be published, and why, is in README 'Update check' and BUILD_LOG §53. Releasing: bump `version` in backend/pyproject.toml, build and publish the wheel, then update `version`, `notes` and `download_url` here.",
+  "version": "0.1.0",
+  "notes": "",
+  "download_url": ""
+}
