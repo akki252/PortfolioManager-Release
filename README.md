@@ -11,7 +11,7 @@ separately.
 
 ```bash
 python3 -m venv ~/portfolio-app
-~/portfolio-app/bin/pip install https://raw.githubusercontent.com/akki252/PortfolioManager-Release/main/portfolio_manager-0.1.0-py3-none-any.whl
+~/portfolio-app/bin/pip install https://raw.githubusercontent.com/akki252/PortfolioManager-Release/main/portfolio_manager-0.2.0-py3-none-any.whl
 ~/portfolio-app/bin/portfolio-manager
 ```
 
